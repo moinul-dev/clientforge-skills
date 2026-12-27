@@ -145,17 +145,21 @@ ClientForge is designed to help you win work **without becoming spam**:
   you and your recipient (for example CAN-SPAM, GDPR/PECR, CASL).
   This pack is not legal advice.
 
-## Free core, future Pro
+## Free core + ClientForge Pro
 
 The 12 skills in this repo are the complete core workflow and they are
 **free under the MIT licence** — use them, fork them, adapt them to
 your trade.
 
-A paid **Pro** edition is planned with extras that take real ongoing
-work to maintain: fill-in templates (proposal, quote, onboarding
-docs), a simple outreach tracker, niche-specific example packs, and
-updates as agents change. The core skills here will stay free either
-way; Pro will never be "the same files behind a paywall".
+Want the extras that take real ongoing work to maintain?
+**[ClientForge Pro](https://www.agensi.io/skills/clientforge-pro-12-freelance-client-getting-skills)**
+is live on Agensi for **$19 one-time** — fill-in templates (proposal,
+quote, onboarding docs), a simple outreach tracker, niche-specific
+example packs, a master skill that runs the whole flow, and updates as
+agents change.
+
+The core skills here will stay free either way; Pro is never "the same
+files behind a paywall".
 
 ## Validate the pack
 
