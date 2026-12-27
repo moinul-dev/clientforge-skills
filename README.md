@@ -172,7 +172,7 @@ secret-looking strings and banned hype claims.
 
 ## Author
 
-Built by **Moinul Islam** — [Moinul Studio](https://moinul-studio.pages.dev),
+Built by **Moinul Islam** — [Moinul Studio](https://moinulstudio.xyz),
 websites and AI tools for small businesses and creators.
 
 If ClientForge helps you land a client, a ⭐ on the repo helps other
